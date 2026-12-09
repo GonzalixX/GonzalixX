@@ -30,9 +30,9 @@ Right now I'm a **founding engineer at Dalatea**, building AI-driven systems and
 
 ```diff
 + 2025 — now   Founding Engineer · Dalatea
-+              AI systems end to end, full-stack architecture, CI/CD, financial risk analytics
++              AI systems, full-stack platform, CI/CD, risk analytics
 + 2025         AI Intern · Accenture
-+              Autonomous Q&A agent for supply chain: Neo4j knowledge graph + LLMs
++              Supply-chain Q&A agent: Neo4j graph + LLMs
 + 2024         Data Science Intern · AVL
 +              Deep learning traffic-sign detection for ADAS
 ```

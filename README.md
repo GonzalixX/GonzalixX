@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/GonzalixX">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=620&lines=Founding+Engineer+%40+Dalatea;Maths+%2B+Computer+Science;MSc+in+Big+Data;AI+%C2%B7+Data+%C2%B7+Systems;I+build+things+that+work." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=620&lines=Founding+Engineer+%40+Dalatea;Maths+%2B+Computer+Science+%40+UVa;MSc+Big+Data+%40+ICAI+%C2%B7+9%2F10;AI+%C2%B7+Data+%C2%B7+Systems;I+build+things+that+work." alt="Typing SVG" />
   </a>
 </p>
 
@@ -19,19 +19,31 @@
 
 ### `> whoami`
 
-Software engineer who likes hard problems: game-playing AIs, computer vision, data pipelines and the odd piece of hardware rescued from the dead.
-I'm a **founding engineer at Dalatea**, building the product from zero.
+<p align="center">
+  <img src="./assets/terminal.svg" alt="neofetch-style card: Founding Engineer at Dalatea, MSc Big Data at Comillas ICAI, BSc Maths + CS at Universidad de Valladolid" width="100%"/>
+</p>
 
-```yaml
-education:
-  - BSc Mathematics
-  - BSc Computer Science
-  - MSc Big Data            # Universidad Pontificia Comillas (ICAI)
-  - Erasmus                 # Università degli Studi di Perugia
-now:      Founding Engineer @ Dalatea
-into:     [AI, data, distributed systems, board-game engines]
-speaks:   [Spanish, English, French, Italian]
+Mathematician and software engineer. I like hard problems: LLM agents that reason over graphs, computer vision, data pipelines, game-playing AIs and the odd piece of hardware rescued from the dead.
+Right now I'm a **founding engineer at Dalatea**, building AI-driven systems and the full-stack platform from zero.
+
+### `> git log --career`
+
+```diff
++ 2025 — now   Founding Engineer · Dalatea
++              AI systems end to end, full-stack architecture, CI/CD, financial risk analytics
++ 2025         AI Intern · Accenture
++              Autonomous Q&A agent for supply chain: Neo4j knowledge graph + LLMs
++ 2024         Data Science Intern · AVL
++              Deep learning traffic-sign detection for ADAS
 ```
+
+### `> cat education.md`
+
+| | |
+|---|---|
+| 🎓 **MSc in Big Data: Technology & Advanced Analytics**<br/>Universidad Pontificia Comillas · ICAI · 2024–25 | **GPA 9/10 · 2 Honors (Matrícula de Honor)**<br/>TFM: *Improving Supply Chain Explainability Using Graph Retrieval-Augmented Generation* |
+| 🎓 **Double degree: BSc Mathematics + BSc Computer Science**<br/>Universidad de Valladolid · 2019–24 | TFG (CS): *Speed-limit sign detection with YOLOv7*, with AVL. mAP@0.5 = 0.944 on GTSDB + DFG + TT100K |
+| 🇮🇹 **Erasmus** · Università degli Studi di Perugia · 2022–23 | |
 
 ### `> stack`
 

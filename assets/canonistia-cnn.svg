@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="130" viewBox="0 0 400 130">
+<style>
+.c{animation:in .8s ease-out 0.60s both}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.g{animation:pulse 3s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+</style>
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7aa2f7"/><stop offset="1" stop-color="#bb9af7"/></linearGradient></defs>
+<g class="c">
+<rect x="1" y="1" width="398" height="128" rx="10" fill="#1a1b27" stroke="#2a2e45"/>
+<rect class="g" x="1" y="1" width="398" height="128" rx="10" fill="none" stroke="url(#b)" stroke-width="1.2"/>
+<text x="22" y="36" font-family="Segoe UI,Ubuntu,sans-serif" font-size="17" font-weight="600" fill="#7aa2f7">canonistia-cnn</text>
+<text y="64" font-family="Segoe UI,Ubuntu,sans-serif" font-size="13" fill="#a9b1d6"><tspan x="22" dy="0">Real-estate room classifier: PyTorch transfer</tspan><tspan x="22" dy="18">learning + Streamlit app.</tspan></text>
+<circle cx="28" cy="108" r="6" fill="#EE4C2C"/>
+<text x="40" y="112" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12" fill="#c0caf5">PyTorch</text>
+</g></svg>

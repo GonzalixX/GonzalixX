@@ -42,12 +42,12 @@ speaks:   [Spanish, English, French, Italian]
 ### `> ls ~/projects`
 
 <p align="center">
-  <a href="https://github.com/GonzalixX/toguz-engine"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GonzalixX&repo=toguz-engine&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/GonzalixX/GonzaGo"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GonzalixX&repo=GonzaGo&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/GonzalixX/img2sgf"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GonzalixX&repo=img2sgf&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/GonzalixX/drobo-fs-sshfs"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GonzalixX&repo=drobo-fs-sshfs&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/GonzalixX/hackathon-no2-forecasting"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GonzalixX&repo=hackathon-no2-forecasting&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/GonzalixX/canonistia-cnn"><img src="https://github-readme-stats.vercel.app/api/pin/?username=GonzalixX&repo=canonistia-cnn&theme=tokyonight&hide_border=true" /></a>
+  <a href="https://github.com/GonzalixX/toguz-engine"><img src="./assets/toguz-engine.svg" /></a>
+  <a href="https://github.com/GonzalixX/GonzaGo"><img src="./assets/GonzaGo.svg" /></a>
+  <a href="https://github.com/GonzalixX/img2sgf"><img src="./assets/img2sgf.svg" /></a>
+  <a href="https://github.com/GonzalixX/drobo-fs-sshfs"><img src="./assets/drobo-fs-sshfs.svg" /></a>
+  <a href="https://github.com/GonzalixX/hackathon-no2-forecasting"><img src="./assets/hackathon-no2-forecasting.svg" /></a>
+  <a href="https://github.com/GonzalixX/canonistia-cnn"><img src="./assets/canonistia-cnn.svg" /></a>
 </p>
 
 <details>
@@ -61,12 +61,7 @@ speaks:   [Spanish, English, French, Italian]
 
 </details>
 
-### `> git log --stats`
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GonzalixX&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GonzalixX&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" />
-</p>
+### `> git log --graph`
 
 <p align="center">
   <picture>

@@ -67,9 +67,7 @@ Right now I'm a **founding engineer at Dalatea**, building AI-driven systems and
 
 | Project | What it is |
 |---|---|
-| [AnalisisTextoNoEstructurado](https://github.com/GonzalixX/AnalisisTextoNoEstructurado) | NLP on Jules Verne novels: NER, LDA topic modeling, BERT2BERT summarization, GPT-2 fine-tuning |
 | [Arkanoid](https://github.com/GonzalixX/Arkanoid) | Arkanoid in Java Swing: 9 levels, power-ups, rankings, colorblind modes |
-| [Backgammon](https://github.com/GonzalixX/Backgammon) | Backgammon in Pygame with LAN multiplayer |
 
 </details>
 

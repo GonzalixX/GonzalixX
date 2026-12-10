@@ -10,7 +10,7 @@
 <rect x="1" y="1" width="398" height="128" rx="10" fill="#1a1b27" stroke="#2a2e45"/>
 <rect class="g" x="1" y="1" width="398" height="128" rx="10" fill="none" stroke="url(#b)" stroke-width="1.2"/>
 <text x="22" y="36" font-family="Segoe UI,Ubuntu,sans-serif" font-size="17" font-weight="600" fill="#7aa2f7">canonistia-cnn</text>
-<text y="64" font-family="Segoe UI,Ubuntu,sans-serif" font-size="13" fill="#a9b1d6"><tspan x="22" dy="0">Real-estate room classifier: PyTorch transfer</tspan><tspan x="22" dy="18">learning + Streamlit app.</tspan></text>
+<text y="64" font-family="Segoe UI,Ubuntu,sans-serif" font-size="13" fill="#a9b1d6"><tspan x="22" dy="0">Real-estate room classifier: 8 backbones compared,</tspan><tspan x="22" dy="18">94.9% val accuracy, Streamlit app.</tspan></text>
 <circle cx="28" cy="108" r="6" fill="#EE4C2C"/>
 <text x="40" y="112" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12" fill="#c0caf5">PyTorch</text>
 </g></svg>

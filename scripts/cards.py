@@ -1,12 +1,13 @@
 import sys, textwrap, html, os
 out = sys.argv[1]
 cards = [
- ("toguz-engine","AI engine for the Central Asian board game Toguz Korgool (Togyzkumalak).","Rust","#dea584"),
- ("GonzaGo","Two-player Go in the browser or as a desktop app. WebRTC peer-to-peer, Go backend.","Go","#00ADD8"),
- ("img2sgf","Computer vision: turns Go board screenshots into SGF game records with OpenCV.","Python","#3572A5"),
- ("drobo-fs-sshfs","Bringing a discontinued Drobo FS NAS back to life as an SSHFS network drive on Windows.","PowerShell","#5391FE"),
- ("hackathon-no2-forecasting","NO2 air-quality forecasting for Madrid. ICAI hackathon.","Jupyter","#DA5B0B"),
- ("canonistia-cnn","Real-estate room classifier: PyTorch transfer learning + Streamlit app.","PyTorch","#EE4C2C"),
+ ("toguz-engine","Gumbel AlphaZero engine for Toguz Korgool: Rust core, self-play training, tablebases, online bot.","Rust","#dea584"),
+ ("GonzaGo","Two-player Go: one Go codebase to WebAssembly + desktop, peer-to-peer over WebRTC. Live demo.","Go","#00ADD8"),
+ ("img2sgf","Computer vision: Go board screenshots to SGF game records with OpenCV, robust to scaling and JPEG noise.","Python","#3572A5"),
+ ("drobo-fs-sshfs","A 2010 NAS revived after its maker's bankruptcy: SSH-encrypted Z: drive for a studio.","PowerShell","#5391FE"),
+ ("hackathon-no2-forecasting","Hourly NO2 forecasting for Madrid: XGBoost, SARIMA and LSTMs. ICAI hackathon.","Jupyter","#DA5B0B"),
+ ("canonistia-cnn","Real-estate room classifier: 8 backbones compared, 94.9% val accuracy, Streamlit app.","PyTorch","#EE4C2C"),
+ ("Arkanoid","Bloock Crusher: brick breaker in Java Swing with 9 world-wonder levels and colorblind modes.","Java","#b07219"),
 ]
 for i,(name,desc,lang,color) in enumerate(cards):
     lines = textwrap.wrap(desc, 52)[:2]

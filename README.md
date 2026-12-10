@@ -51,6 +51,31 @@ Right now I'm a **founding engineer at Dalatea**, building AI-driven systems and
   <img src="https://skillicons.dev/icons?i=python,rust,go,ts,java,scala,pytorch,sklearn,spark,kafka,postgres,mongodb,docker,aws,linux,git&perline=8&theme=dark" />
 </p>
 
+### `> ./demo --featured`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/GonzalixX/toguz-engine"><img src="https://raw.githubusercontent.com/GonzalixX/toguz-engine/main/docs/media/tk-play.gif" alt="toguz-engine: the engine playing Toguz Korgool on the browser board" width="100%"/></a>
+<p align="center"><b><a href="https://github.com/GonzalixX/toguz-engine">toguz-engine</a></b><br/><sub>Gumbel AlphaZero in Rust for a Central Asian mancala, from rules core to online bot</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://gonzago.onrender.com"><img src="https://raw.githubusercontent.com/GonzalixX/GonzaGo/main/docs/media/gameplay.gif" alt="GonzaGo: a game of Go being played in the browser" width="100%"/></a>
+<p align="center"><b><a href="https://github.com/GonzalixX/GonzaGo">GonzaGo</a></b> · <a href="https://gonzago.onrender.com">▶ play it live</a><br/><sub>Go compiled to WebAssembly, peer-to-peer over WebRTC</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/GonzalixX/img2sgf"><img src="https://raw.githubusercontent.com/GonzalixX/img2sgf/master/docs/media/pipeline.gif" alt="img2sgf: a Go board screenshot turned into an SGF record step by step" width="100%"/></a>
+<p align="center"><b><a href="https://github.com/GonzalixX/img2sgf">img2sgf</a></b><br/><sub>Screenshot in, SGF game record out: classical computer vision</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/GonzalixX/Arkanoid"><img src="https://raw.githubusercontent.com/GonzalixX/Arkanoid/main/docs/media/gameplay.gif" alt="Bloock Crusher: three levels of the brick breaker being played" width="100%"/></a>
+<p align="center"><b><a href="https://github.com/GonzalixX/Arkanoid">Bloock Crusher</a></b><br/><sub>Brick breaker in Java Swing: 9 world-wonder levels, colorblind modes</sub></p>
+</td>
+</tr>
+</table>
+
 ### `> ls ~/projects`
 
 <p align="center">
@@ -60,16 +85,8 @@ Right now I'm a **founding engineer at Dalatea**, building AI-driven systems and
   <a href="https://github.com/GonzalixX/drobo-fs-sshfs"><img src="./assets/drobo-fs-sshfs.svg" /></a>
   <a href="https://github.com/GonzalixX/hackathon-no2-forecasting"><img src="./assets/hackathon-no2-forecasting.svg" /></a>
   <a href="https://github.com/GonzalixX/canonistia-cnn"><img src="./assets/canonistia-cnn.svg" /></a>
+  <a href="https://github.com/GonzalixX/Arkanoid"><img src="./assets/Arkanoid.svg" /></a>
 </p>
-
-<details>
-<summary><b>More projects</b></summary>
-
-| Project | What it is |
-|---|---|
-| [Arkanoid](https://github.com/GonzalixX/Arkanoid) | Arkanoid in Java Swing: 9 levels, power-ups, rankings, colorblind modes |
-
-</details>
 
 ### `> git log --graph`
 

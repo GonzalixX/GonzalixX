@@ -41,8 +41,8 @@ Right now I'm a **founding engineer at Dalatea**, building AI-driven systems and
 
 | | |
 |---|---|
-| 🎓 **MSc in Big Data: Technology & Advanced Analytics**<br/>Universidad Pontificia Comillas · ICAI · 2024–25 | **GPA 9/10 · 2 Honors (Matrícula de Honor)**<br/>TFM: *Improving Supply Chain Explainability Using Graph Retrieval-Augmented Generation* |
-| 🎓 **Double degree: BSc Mathematics + BSc Computer Science**<br/>Universidad de Valladolid · 2019–24 | TFG (CS): *Speed-limit sign detection with YOLOv7*, with AVL. mAP@0.5 = 0.944 on GTSDB + DFG + TT100K |
+| 🎓 **MSc in Big Data: Technology & Advanced Analytics**<br/>Universidad Pontificia Comillas · ICAI · 2024–25 | **GPA 9/10 · 2 Honors (Matrícula de Honor)**<br/>📄 TFM: [*Graph RAG for supply-chain interpretation and analysis*](http://hdl.handle.net/11531/98573) |
+| 🎓 **Double degree: BSc Mathematics + BSc Computer Science**<br/>Universidad de Valladolid · 2019–24 | 📄 TFG Maths (Facultad de Ciencias): [*Statistical learning for traffic-sign recognition*](https://uvadoc.uva.es/handle/10324/71072)<br/>📄 TFG CS (EII Segovia, with AVL): [*AI model for traffic-sign detection and recognition*](https://uvadoc.uva.es/handle/10324/69188) · YOLOv7, mAP@0.5 = 0.944 |
 | 🇮🇹 **Erasmus** · Università degli Studi di Perugia · 2022–23 | |
 
 ### `> stack`

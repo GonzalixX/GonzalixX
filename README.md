@@ -26,6 +26,12 @@
 Mathematician and software engineer. I like hard problems: LLM agents that reason over graphs, computer vision, data pipelines, game-playing AIs and the odd piece of hardware rescued from the dead.
 Right now I'm a **founding engineer at Dalatea**, building AI-driven systems and the full-stack platform from zero.
 
+### `> stack`
+
+<p align="center">
+  <img src="./assets/stack.svg" alt="Tech stack. Languages: Python, TypeScript, JavaScript, Go, Rust, Java, Scala, Bash. AI/ML: PyTorch, TensorFlow, scikit-learn, OpenCV, Hugging Face, Streamlit. Big Data: Spark, Hadoop, Hive, HBase, Kafka, NiFi. Databases: PostgreSQL, Supabase, MongoDB, Neo4j, Redis, Elasticsearch. Cloud/DevOps: Docker, Terraform, Jenkins, AWS, Linux, Git. Dataviz: Grafana, Tableau, Power BI." width="608"/>
+</p>
+
 ### `> git log --career`
 
 ```diff
@@ -44,12 +50,6 @@ Right now I'm a **founding engineer at Dalatea**, building AI-driven systems and
 | 🎓 **MSc in Big Data: Technology & Advanced Analytics**<br/>Universidad Pontificia Comillas · ICAI · 2024–25 | **GPA 9/10 · 2 Honors (Matrícula de Honor)**<br/>📄 TFM: [*Graph RAG for supply-chain interpretation and analysis*](http://hdl.handle.net/11531/98573) |
 | 🎓 **Double degree: BSc Mathematics + BSc Computer Science**<br/>Universidad de Valladolid · 2019–24 | 📄 TFG Maths (Facultad de Ciencias): [*Statistical learning for traffic-sign recognition*](https://uvadoc.uva.es/handle/10324/71072)<br/>📄 TFG CS (EII Segovia, with AVL): [*AI model for traffic-sign detection and recognition*](https://uvadoc.uva.es/handle/10324/69188) · YOLOv7, mAP@0.5 = 0.944 |
 | 🇮🇹 **Erasmus** · Università degli Studi di Perugia · 2022–23 | |
-
-### `> stack`
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,rust,go,ts,java,scala,pytorch,sklearn,spark,kafka,postgres,mongodb,docker,aws,linux,git&perline=8&theme=dark" />
-</p>
 
 ### `> ./demo --featured`
 

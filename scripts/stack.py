@@ -58,7 +58,7 @@ W = LABEL_W + cols * (TILE + GAP) - GAP + 4
 H = len(GROUPS) * (TILE + ROW_GAP) - ROW_GAP + 4
 out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">',
        '<style>.l{font:600 15px "Segoe UI",Ubuntu,Helvetica,sans-serif;fill:#7aa2f7}'
-       '.t{animation:in .5s ease-out both}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}</style>']
+       '</style>']
 for r, (label, items) in enumerate(GROUPS):
     y = 2 + r * (TILE + ROW_GAP)
     out.append(f'<text class="l" x="2" y="{y + TILE/2 + 5}">{label}</text>')
@@ -71,7 +71,7 @@ for r, (label, items) in enumerate(GROUPS):
         svg = re.sub(r'href="#([^"]+)"', lambda m: f'href="#{pre}{m.group(1)}"', svg)
         svg = svg.replace("<svg ", f'<svg x="{x}" y="{y}" ', 1)
         svg = re.sub(r'width="256" height="256"', f'width="{TILE}" height="{TILE}"', svg, count=1)
-        out.append(f'<g class="t" style="animation-delay:{(r*0.08 + c*0.04):.2f}s">{svg}</g>')
+        out.append(svg)
 out.append("</svg>")
 open(sys.argv[1], "w", encoding="utf-8").write("\n".join(out))
 print("ok", W, H)

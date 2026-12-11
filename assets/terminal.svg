@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="426" viewBox="0 0 860 426">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="360" viewBox="0 0 860 360">
 <style>
 text{font-family:Consolas,'Fira Code','DejaVu Sans Mono',Menlo,monospace;font-size:14px;white-space:pre}
 .l{opacity:0;animation:show .01s linear forwards}
@@ -9,7 +9,7 @@ text{font-family:Consolas,'Fira Code','DejaVu Sans Mono',Menlo,monospace;font-si
 @keyframes blink{50%{opacity:0}}
 </style>
 <defs><clipPath id="tc"><rect class="type" x="44" y="46" height="24" width="0"/></clipPath></defs>
-<rect width="860" height="426" rx="12" fill="#0d1117" stroke="#30363d"/>
+<rect width="860" height="360" rx="12" fill="#0d1117" stroke="#30363d"/>
 <rect width="860" height="34" rx="12" fill="#161b22"/><rect y="22" width="860" height="12" fill="#161b22"/>
 <circle cx="22" cy="17" r="6" fill="#ff5f56"/><circle cx="42" cy="17" r="6" fill="#ffbd2e"/><circle cx="62" cy="17" r="6" fill="#27c93f"/>
 <text x="430" y="22" text-anchor="middle" fill="#8b949e" font-size="13">gonza@dalatea: ~</text>
@@ -30,19 +30,16 @@ text{font-family:Consolas,'Fira Code','DejaVu Sans Mono',Menlo,monospace;font-si
 <text class="l" style="animation-delay:2.33s" x="210" y="158"><tspan fill="#bb9af7" font-weight="bold">Prev</tspan><tspan fill="#565f89">: </tspan><tspan fill="#a9b1d6">AI Intern @ Accenture · Data Science Intern @ AVL</tspan></text>
 <text class="l" style="animation-delay:2.49s" x="210" y="180"><tspan fill="#bb9af7" font-weight="bold">MSc</tspan><tspan fill="#565f89">: </tspan><tspan fill="#a9b1d6">Big Data · Comillas ICAI · GPA 9/10 · 2× Honors</tspan></text>
 <text class="l" style="animation-delay:2.65s" x="210" y="202"><tspan fill="#bb9af7" font-weight="bold">BSc</tspan><tspan fill="#565f89">: </tspan><tspan fill="#a9b1d6">Mathematics + Computer Science · Univ. Valladolid</tspan></text>
-<text class="l" style="animation-delay:2.81s" x="210" y="224"><tspan fill="#bb9af7" font-weight="bold">TFM</tspan><tspan fill="#565f89">: </tspan><tspan fill="#a9b1d6">Graph RAG for supply-chain analysis</tspan></text>
-<text class="l" style="animation-delay:2.97s" x="210" y="246"><tspan fill="#bb9af7" font-weight="bold">TFG</tspan><tspan fill="#565f89">: </tspan><tspan fill="#a9b1d6">Maths: statistical learning for traffic signs</tspan></text>
-<text class="l" style="animation-delay:3.13s" x="210" y="268"><tspan fill="#bb9af7" font-weight="bold">TFG</tspan><tspan fill="#565f89">: </tspan><tspan fill="#a9b1d6">CS: YOLOv7 traffic-sign detection · mAP 0.944</tspan></text>
-<text class="l" style="animation-delay:3.29s" x="210" y="290"><tspan fill="#bb9af7" font-weight="bold">Stack</tspan><tspan fill="#565f89">: </tspan><tspan fill="#a9b1d6">Python · Rust · Go · TypeScript · Spark · Kafka</tspan></text>
-<text class="l" style="animation-delay:3.45s" x="210" y="312"><tspan fill="#bb9af7" font-weight="bold">Focus</tspan><tspan fill="#565f89">: </tspan><tspan fill="#a9b1d6">LLM agents · RAG · data systems · game AIs</tspan></text>
-<text class="l" style="animation-delay:3.61s" x="210" y="334"><tspan fill="#bb9af7" font-weight="bold">Langs</tspan><tspan fill="#565f89">: </tspan><tspan fill="#a9b1d6">ES · EN · FR · IT</tspan></text>
-<rect class="l" style="animation-delay:3.77s" x="210" y="350" width="28" height="14" fill="#f7768e"/>
-<rect class="l" style="animation-delay:3.82s" x="240" y="350" width="28" height="14" fill="#ff9e64"/>
-<rect class="l" style="animation-delay:3.87s" x="270" y="350" width="28" height="14" fill="#e0af68"/>
-<rect class="l" style="animation-delay:3.92s" x="300" y="350" width="28" height="14" fill="#9ece6a"/>
-<rect class="l" style="animation-delay:3.97s" x="330" y="350" width="28" height="14" fill="#73daca"/>
-<rect class="l" style="animation-delay:4.02s" x="360" y="350" width="28" height="14" fill="#7aa2f7"/>
-<rect class="l" style="animation-delay:4.07s" x="390" y="350" width="28" height="14" fill="#bb9af7"/>
-<rect class="l" style="animation-delay:4.12s" x="420" y="350" width="28" height="14" fill="#c0caf5"/>
-<g class="l" style="animation-delay:4.37s"><text x="24" y="406" fill="#9ece6a">$</text><rect class="cur" x="44" y="393" width="9" height="17" fill="#c0caf5"/></g>
+<text class="l" style="animation-delay:2.81s" x="210" y="224"><tspan fill="#bb9af7" font-weight="bold">Stack</tspan><tspan fill="#565f89">: </tspan><tspan fill="#a9b1d6">Python · Rust · Go · TypeScript · Spark · Kafka</tspan></text>
+<text class="l" style="animation-delay:2.97s" x="210" y="246"><tspan fill="#bb9af7" font-weight="bold">Focus</tspan><tspan fill="#565f89">: </tspan><tspan fill="#a9b1d6">LLM agents · RAG · data systems · game AIs</tspan></text>
+<text class="l" style="animation-delay:3.13s" x="210" y="268"><tspan fill="#bb9af7" font-weight="bold">Langs</tspan><tspan fill="#565f89">: </tspan><tspan fill="#a9b1d6">ES · EN · FR · IT</tspan></text>
+<rect class="l" style="animation-delay:3.29s" x="210" y="284" width="28" height="14" fill="#f7768e"/>
+<rect class="l" style="animation-delay:3.34s" x="240" y="284" width="28" height="14" fill="#ff9e64"/>
+<rect class="l" style="animation-delay:3.39s" x="270" y="284" width="28" height="14" fill="#e0af68"/>
+<rect class="l" style="animation-delay:3.44s" x="300" y="284" width="28" height="14" fill="#9ece6a"/>
+<rect class="l" style="animation-delay:3.49s" x="330" y="284" width="28" height="14" fill="#73daca"/>
+<rect class="l" style="animation-delay:3.54s" x="360" y="284" width="28" height="14" fill="#7aa2f7"/>
+<rect class="l" style="animation-delay:3.59s" x="390" y="284" width="28" height="14" fill="#bb9af7"/>
+<rect class="l" style="animation-delay:3.64s" x="420" y="284" width="28" height="14" fill="#c0caf5"/>
+<g class="l" style="animation-delay:3.89s"><text x="24" y="340" fill="#9ece6a">$</text><rect class="cur" x="44" y="327" width="9" height="17" fill="#c0caf5"/></g>
 </svg>

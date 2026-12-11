@@ -11,6 +11,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Madrid,%20Spain-1a1b27?style=for-the-badge&logo=googlemaps&logoColor=7aa2f7" />
   <img src="https://img.shields.io/badge/Founding%20Engineer-Dalatea-1a1b27?style=for-the-badge&logo=rocket&logoColor=bb9af7" />
+  <a href="https://www.linkedin.com/in/gonzalo-bobillo-rincon"><img src="https://img.shields.io/badge/LinkedIn-1a1b27?style=for-the-badge&logo=linkedin&logoColor=7aa2f7" /></a>
   <img src="https://komarev.com/ghpvc/?username=GonzalixX&style=for-the-badge&color=7aa2f7&label=VISITS" />
 </p>
 
@@ -22,7 +23,9 @@
   <img src="./assets/terminal.svg" alt="Founding engineer at Dalatea. Previously AI intern at Accenture and data science intern at AVL. MSc Big Data at Comillas ICAI, BSc Maths and Computer Science at Universidad de Valladolid." width="100%"/>
 </p>
 
-I studied Maths and Computer Science in Valladolid and then did the MSc in Big Data at ICAI. Now I'm a founding engineer at Dalatea, where I work on the AI side and on the web platform (backend, infra, CI/CD).
+I studied Maths and Computer Science in Valladolid and then did the MSc in Big Data at ICAI. Now I'm a founding engineer at Dalatea, which makes software for banks (regulatory capital and risk). There I set up the AWS infrastructure with Terraform and Jenkins, built a RAG assistant over the CRR3 banking regulation (FastAPI + Supabase), and work across the main platform, plus scrapers, internal tools and a voice-agent prototype.
+
+Before that I was an AI intern at Accenture (a Q&A agent over a Neo4j supply-chain graph) and a data science intern at AVL (traffic-sign detection for driver assistance).
 
 In my free time I tend to build things around board games, as you can see below.
 
@@ -31,17 +34,6 @@ In my free time I tend to build things around board games, as you can see below.
 <p align="center">
   <img src="./assets/stack.svg" alt="Languages: Python, TypeScript, JavaScript, Go, Rust, Java, Scala, Bash. AI/ML: PyTorch, TensorFlow, scikit-learn, OpenCV, Hugging Face, Streamlit. Big data: Spark, Hadoop, Hive, HBase, Kafka, NiFi. Databases: PostgreSQL, Supabase, MongoDB, Neo4j, Redis, Elasticsearch. Cloud/DevOps: Docker, Terraform, Jenkins, AWS, Linux, Git. Dataviz: Grafana, Tableau, Power BI." width="608"/>
 </p>
-
-### `> git log --career`
-
-```diff
-+ 2025 - now   Founding Engineer · Dalatea
-+              AI systems, full-stack platform, CI/CD, risk analytics
-+ 2025         AI Intern · Accenture
-+              Supply-chain Q&A agent: Neo4j graph + LLMs
-+ 2024         Data Science Intern · AVL
-+              Deep learning traffic-sign detection for ADAS
-```
 
 ### `> cat education.md`
 

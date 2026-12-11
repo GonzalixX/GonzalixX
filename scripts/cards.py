@@ -4,9 +4,9 @@ cards = [
  ("toguz-engine","Gumbel AlphaZero engine for Toguz Korgool: Rust core, self-play training, tablebases, online bot.","Rust","#dea584"),
  ("GonzaGo","Two-player Go: one Go codebase to WebAssembly + desktop, peer-to-peer over WebRTC. Live demo.","Go","#00ADD8"),
  ("img2sgf","Computer vision: Go board screenshots to SGF game records with OpenCV, robust to scaling and JPEG noise.","Python","#3572A5"),
- ("drobo-fs-sshfs","A 2010 NAS revived after its maker's bankruptcy: SSH-encrypted Z: drive for a studio.","PowerShell","#5391FE"),
- ("hackathon-no2-forecasting","Hourly NO2 forecasting for Madrid: XGBoost, SARIMA and LSTMs. ICAI hackathon.","Jupyter","#DA5B0B"),
- ("canonistia-cnn","Real-estate room classifier: 8 backbones compared, 94.9% val accuracy, Streamlit app.","PyTorch","#EE4C2C"),
+ ("drobo-fs-sshfs","Getting a 2010 NAS working again after its maker went bust, as an SSH network drive.","PowerShell","#5391FE"),
+ ("hackathon-no2-forecasting","Hourly NO2 forecasting for a Madrid station. Hackathon from the ICAI master's.","Jupyter","#DA5B0B"),
+ ("canonistia-cnn","Classifies real-estate photos by room type. PyTorch transfer learning, ~95% accuracy.","PyTorch","#EE4C2C"),
  ("Arkanoid","Bloock Crusher: brick breaker in Java Swing with 9 world-wonder levels and colorblind modes.","Java","#b07219"),
 ]
 for i,(name,desc,lang,color) in enumerate(cards):

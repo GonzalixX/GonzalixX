@@ -10,7 +10,7 @@
 <rect x="1" y="1" width="398" height="128" rx="10" fill="#1a1b27" stroke="#2a2e45"/>
 <rect class="g" x="1" y="1" width="398" height="128" rx="10" fill="none" stroke="url(#b)" stroke-width="1.2"/>
 <text x="22" y="36" font-family="Segoe UI,Ubuntu,sans-serif" font-size="17" font-weight="600" fill="#7aa2f7">drobo-fs-sshfs</text>
-<text y="64" font-family="Segoe UI,Ubuntu,sans-serif" font-size="13" fill="#a9b1d6"><tspan x="22" dy="0">A 2010 NAS revived after its maker&#x27;s bankruptcy:</tspan><tspan x="22" dy="18">SSH-encrypted Z: drive for a studio.</tspan></text>
+<text y="64" font-family="Segoe UI,Ubuntu,sans-serif" font-size="13" fill="#a9b1d6"><tspan x="22" dy="0">Getting a 2010 NAS working again after its maker</tspan><tspan x="22" dy="18">went bust, as an SSH network drive.</tspan></text>
 <circle cx="28" cy="108" r="6" fill="#5391FE"/>
 <text x="40" y="112" font-family="Segoe UI,Ubuntu,sans-serif" font-size="12" fill="#c0caf5">PowerShell</text>
 </g></svg>

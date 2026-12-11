@@ -1,6 +1,22 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:7aa2f7&height=200&section=header&text=Hi,%20I'm%20Gonza&fontSize=56&fontColor=c0caf5&animation=fadeIn&fontAlignY=40&desc=Madrid,%20Spain&descAlignY=60&descSize=16" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:7aa2f7&height=220&section=header&text=Hi,%20I'm%20Gonza&fontSize=60&fontColor=c0caf5&animation=fadeIn&fontAlignY=38&desc=Founding%20Engineer%20@%20Dalatea&descAlignY=58&descSize=18" width="100%"/>
 </p>
+
+<p align="center">
+  <a href="https://github.com/GonzalixX">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=620&lines=Founding+Engineer+%40+Dalatea;Maths+%2B+Computer+Science+%40+UVa;MSc+Big+Data+%40+ICAI+%C2%B7+9%2F10;AI+%C2%B7+Data+%C2%B7+Systems;I+build+things+that+work." alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Madrid,%20Spain-1a1b27?style=for-the-badge&logo=googlemaps&logoColor=7aa2f7" />
+  <img src="https://img.shields.io/badge/Founding%20Engineer-Dalatea-1a1b27?style=for-the-badge&logo=rocket&logoColor=bb9af7" />
+  <img src="https://komarev.com/ghpvc/?username=GonzalixX&style=for-the-badge&color=7aa2f7&label=VISITS" />
+</p>
+
+---
+
+### `> whoami`
 
 <p align="center">
   <img src="./assets/terminal.svg" alt="Founding engineer at Dalatea. Previously AI intern at Accenture and data science intern at AVL. MSc Big Data at Comillas ICAI, BSc Maths and Computer Science at Universidad de Valladolid." width="100%"/>
@@ -8,17 +24,32 @@
 
 I studied Maths and Computer Science in Valladolid and then did the MSc in Big Data at ICAI. Now I'm a founding engineer at Dalatea, where I work on the AI side and on the web platform (backend, infra, CI/CD).
 
-Before that I did internships at Accenture (a Q&A agent over a Neo4j supply-chain graph; my master's thesis was on the same topic) and at AVL (traffic-sign detection for driver assistance).
-
 In my free time I tend to build things around board games, as you can see below.
 
-## Stack
+### `> stack`
 
 <p align="center">
   <img src="./assets/stack.svg" alt="Languages: Python, TypeScript, JavaScript, Go, Rust, Java, Scala, Bash. AI/ML: PyTorch, TensorFlow, scikit-learn, OpenCV, Hugging Face, Streamlit. Big data: Spark, Hadoop, Hive, HBase, Kafka, NiFi. Databases: PostgreSQL, Supabase, MongoDB, Neo4j, Redis, Elasticsearch. Cloud/DevOps: Docker, Terraform, Jenkins, AWS, Linux, Git. Dataviz: Grafana, Tableau, Power BI." width="608"/>
 </p>
 
-## Projects
+### `> git log --career`
+
+```diff
++ 2025 - now   Founding Engineer · Dalatea
++              AI systems, full-stack platform, CI/CD, risk analytics
++ 2025         AI Intern · Accenture
++              Supply-chain Q&A agent: Neo4j graph + LLMs
++ 2024         Data Science Intern · AVL
++              Deep learning traffic-sign detection for ADAS
+```
+
+### `> cat education.md`
+
+- MSc in Big Data, Universidad Pontificia Comillas (ICAI), 2024-25. GPA 9/10. Thesis: [Graph RAG for supply-chain interpretation and analysis](http://hdl.handle.net/11531/98573)
+- BSc Mathematics + BSc Computer Science (double degree), Universidad de Valladolid, 2019-24. Theses: [statistical learning for traffic-sign recognition](https://uvadoc.uva.es/handle/10324/71072) (Maths) and [traffic-sign detection with YOLOv7](https://uvadoc.uva.es/handle/10324/69188) (CS, with AVL)
+- Erasmus year at Università degli Studi di Perugia, 2022-23
+
+### `> ./demo --featured`
 
 <table>
 <tr>
@@ -43,17 +74,15 @@ In my free time I tend to build things around board games, as you can see below.
 </tr>
 </table>
 
+### `> ls ~/projects`
+
 <p align="center">
   <a href="https://github.com/GonzalixX/drobo-fs-sshfs"><img src="./assets/drobo-fs-sshfs.svg" /></a>
   <a href="https://github.com/GonzalixX/hackathon-no2-forecasting"><img src="./assets/hackathon-no2-forecasting.svg" /></a>
   <a href="https://github.com/GonzalixX/canonistia-cnn"><img src="./assets/canonistia-cnn.svg" /></a>
 </p>
 
-## Education
-
-- MSc in Big Data, Universidad Pontificia Comillas (ICAI), 2024-25. GPA 9/10. Thesis: [Graph RAG for supply-chain interpretation and analysis](http://hdl.handle.net/11531/98573)
-- BSc Mathematics + BSc Computer Science (double degree), Universidad de Valladolid, 2019-24. Theses: [statistical learning for traffic-sign recognition](https://uvadoc.uva.es/handle/10324/71072) (Maths) and [traffic-sign detection with YOLOv7](https://uvadoc.uva.es/handle/10324/69188) (CS, with AVL)
-- Erasmus year at Università degli Studi di Perugia, 2022-23
+### `> git log --graph`
 
 <p align="center">
   <picture>
@@ -61,4 +90,8 @@ In my free time I tend to build things around board games, as you can see below.
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GonzalixX/GonzalixX/output/github-snake.svg" />
     <img alt="contribution snake" src="https://raw.githubusercontent.com/GonzalixX/GonzalixX/output/github-snake-dark.svg" />
   </picture>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:1a1b27,100:0d1117&height=120&section=footer" width="100%"/>
 </p>

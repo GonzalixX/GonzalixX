@@ -12,6 +12,7 @@
   <img src="https://img.shields.io/badge/Madrid,%20Spain-1a1b27?style=for-the-badge&logo=googlemaps&logoColor=7aa2f7" />
   <img src="https://img.shields.io/badge/Founding%20Engineer-Dalatea-1a1b27?style=for-the-badge&logo=rocket&logoColor=bb9af7" />
   <a href="https://www.linkedin.com/in/gonzalo-bobillo-rincon"><img src="https://img.shields.io/badge/LinkedIn-Gonzalo%20Bobillo-0A66C2?style=for-the-badge&labelColor=1a1b27" /></a>
+  <a href="mailto:gonzalobobillo@gmail.com"><img src="https://img.shields.io/badge/Email-gonzalobobillo%40gmail.com-bb9af7?style=for-the-badge&labelColor=1a1b27" /></a>
   <img src="https://komarev.com/ghpvc/?username=GonzalixX&style=for-the-badge&color=7aa2f7&label=VISITS" />
 </p>
 
